@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Student Speaking Assessment Report</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+  <h1>Speaking Assessment Report</h1>
+  <h2 id="studentName"></h2>
+
+  <section class="summary">
+    <h3>Summary of Scores</h3>
+    <div class="overall">
+      <span id="overallScore"></span> / 9
+    </div>
+
+    <div class="skills">
+      <div>Pronunciation <span id="pronunciation"></span></div>
+      <div>Fluency <span id="fluency"></span></div>
+      <div>Vocabulary <span id="vocabulary"></span></div>
+      <div>Grammar <span id="grammar"></span></div>
+    </div>
+  </section>
+
+  <section class="chart">
+    <canvas id="scoreChart"></canvas>
+  </section>
+
+  <section class="feedback">
+    <h3>Descriptive Feedback</h3>
+    <p id="feedbackText"></p>
+  </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

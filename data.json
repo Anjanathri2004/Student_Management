@@ -1,0 +1,10 @@
+{
+  "studentName": "John Doe",
+  "overallScore": 7,
+  "scores": {
+    "pronunciation": 7,
+    "fluency": 6,
+    "vocabulary": 8,
+    "grammar": 7
+  }
+}
